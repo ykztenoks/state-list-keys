@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+button {
+  padding: 2%;
+  width: 100%;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 90vw;
+}
+
+.counter {
+  width: 50%;
+}
+
+img {
+  width: 10vw;
+}
+
+.student-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 5%;
+}
+
+.student-card {
+  width: 20vw;
+}
+
+.delete-btn {
+  transition: 0.5s ease-in-out;
+}
+
+.delete-btn:hover {
+  transform: scale(125%);
+  background-color: red;
+}
